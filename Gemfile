@@ -75,7 +75,7 @@ end
 # Own gems
 gem "devise"
 
-gem "ruby_llm", "~> 2.2"
+gem "ruby_llm", "~> 2.3"
 
 gem "kramdown", "~> 2.6"
 gem "rouge", "~> 5.1"
